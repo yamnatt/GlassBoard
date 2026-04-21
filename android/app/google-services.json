@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "307296239136",
+    "project_id": "glassboard-558b4",
+    "storage_bucket": "glassboard-558b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307296239136:android:4bc2cf0852d574250f8645",
+        "android_client_info": {
+          "package_name": "com.example.glassboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUAUGvwMHJP8AZWhUe6EBpb6aXcncPL3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307296239136:android:eff366c2990128200f8645",
+        "android_client_info": {
+          "package_name": "kt.glassboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUAUGvwMHJP8AZWhUe6EBpb6aXcncPL3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
